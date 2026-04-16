@@ -3,7 +3,7 @@
 ## Jupyter Notebooks
 
 
-- [Aula 04](arquivos/notebooks/Semana04_EstruturasRepeticao.ipynb)
+- [Semana 04](arquivos/notebooks/Semana04_EstruturasRepeticao.ipynb)
 
 
 
