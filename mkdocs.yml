@@ -1,0 +1,60 @@
+site_name: Ambiente Virtual da Disciplina
+site_description: Conteúdo acadêmico, atividades e materiais
+site_author: Professor Valdeir Filho
+
+theme:
+  name: material
+  language: pt-BR
+
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Tema escuro
+
+    - scheme: slate
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Tema claro
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Início: index.md
+  - Disciplina:
+      - Cronograma: cronograma.md
+      - Plano de Ensino: plano.md
+  - Aulas:
+      - Aula 01: aulas/aula01.md
+      - Aula 02: aulas/aula02.md
+  - Atividades:
+      - Atividade 01: atividades/atividade01.md
+  - Materiais:
+      - Leituras: materiais/leituras.md
+  - Avisos: avisos.md
